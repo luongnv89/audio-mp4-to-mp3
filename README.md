@@ -12,7 +12,7 @@ The script has been designed to handle both MP4 files containing a video stream 
 
 1.  **Clone the repository:**
     ```bash
-    git clone <repository-url>
+    git clone https://github.com/luongnv89/audio-mp4-to-mp3.git
     cd mp42mp3
     ```
 
