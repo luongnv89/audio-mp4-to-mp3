@@ -13,8 +13,8 @@ The script has been designed to handle both MP4 files containing a video stream 
 1.  **Clone the repository:**
     ```bash
     git clone https://github.com/luongnv89/audio-mp4-to-mp3.git
-    cd mp42mp3
-    ```
+    cd audio-mp4-to-mp3/ 
+   ```
 
 2.  **Create a virtual environment:**
     ```bash
