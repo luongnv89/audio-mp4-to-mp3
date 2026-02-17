@@ -1,3 +1,5 @@
+<p align="center"><img src="logo.png" alt="mp4-to-mp3 Logo" width="400"></p>
+
 # MP4 to MP3 Converter
 
 A simple Python script to convert MP4 files (both video and audio-only) to MP3 audio files.

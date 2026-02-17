@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 120" width="400" height="120">
+  <defs>
+    <style>
+      .wordmark { font-family: 'Inter', 'Helvetica Neue', 'Arial', sans-serif; font-size: 28px; font-weight: 700; fill: #000000; }
+      .tagline { font-family: 'Inter', 'Helvetica Neue', 'Arial', sans-serif; font-size: 11px; font-weight: 400; fill: #6B7280; }
+    </style>
+  </defs>
+  <!-- Symbol: Play button transforming into music note -->
+  <g transform="translate(20, 12)">
+    <!-- Play button triangle -->
+    <polygon points="0,0 0,72 54,36" fill="#000000" opacity="0.9"/>
+    <!-- Transformation arrow -->
+    <path d="M58 36 C66 36, 70 36, 74 32" stroke="#22C55E" stroke-width="2.5" fill="none" stroke-linecap="round"/>
+    <path d="M70 28 L74 32 L70 36" stroke="#22C55E" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+    <!-- Music note -->
+    <ellipse cx="88" cy="68" rx="10" ry="8" fill="#22C55E"/>
+    <rect x="96" y="16" width="3.5" height="54" fill="#22C55E"/>
+    <path d="M99.5 16 C99.5 16, 112 12, 112 26 L112 32 C112 22, 99.5 24, 99.5 24" fill="#22C55E"/>
+  </g>
+  <!-- Wordmark -->
+  <text x="148" y="62" class="wordmark">mp4-to-mp3</text>
+  <text x="148" y="82" class="tagline">Video to audio converter</text>
+</svg>
